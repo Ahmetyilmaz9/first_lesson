@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "221001174439",
+    "project_id": "firstlesson-flutter-project",
+    "storage_bucket": "firstlesson-flutter-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221001174439:android:62998d876aa7ed589d7a82",
+        "android_client_info": {
+          "package_name": "com.example.first_lesson"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKWYvOt9nAzn7F0U3QMax7O4mF7jgYl8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
